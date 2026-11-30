@@ -11617,6 +11617,34 @@ g7.8xlarge:
   :vcpu: 32
   :virtualization_type: []
   :vpc_only: true
+g7.metal:
+  :architecture:
+  - :x86_64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: G7 Metal
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: GPU instance
+  :instance_store_size: 8160437862400
+  :instance_store_size_gb: 7600.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 2
+  :intel_aes_ni: true
+  :intel_avx: true
+  :intel_avx2: true
+  :intel_turbo: true
+  :memory: 824633720832
+  :memory_gb: 768
+  :name: g7.metal
+  :network_performance: :very_high
+  :physical_processor: Intel Xeon Scalable (Granite Rapids)
+  :processor_clock_speed: 3.9 GHz
+  :vcpu: 192
+  :virtualization_type: []
+  :vpc_only: true
 g7e.12xlarge:
   :architecture:
   - :x86_64
@@ -37557,6 +37585,62 @@ trn2.48xlarge:
   :network_performance: :very_high
   :physical_processor: Intel Xeon Scalable (Sapphire Rapids)
   :processor_clock_speed: Up to 3.9 GHz
+  :vcpu: 192
+  :virtualization_type: []
+  :vpc_only: true
+trn3.3xlarge:
+  :architecture:
+  - :x86_64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: TRN3 3xlarge
+  :ebs_only: true
+  :ebs_optimized_available: false
+  :enhanced_networking: true
+  :family: Machine Learning ASIC Instances
+  :instance_store_size: 0
+  :instance_store_size_gb: 0.0
+  :instance_store_type:
+  :instance_store_volumes: 0
+  :intel_aes_ni: true
+  :intel_avx: true
+  :intel_avx2:
+  :intel_turbo: true
+  :memory: 137438953472
+  :memory_gb: 128
+  :name: trn3.3xlarge
+  :network_performance: :very_high
+  :physical_processor: Intel Xeon Scalable (Emerald Rapids)
+  :processor_clock_speed: 3.2 GHz
+  :vcpu: 12
+  :virtualization_type: []
+  :vpc_only: true
+trn3.48xlarge:
+  :architecture:
+  - :x86_64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: TRN3 48xlarge
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Machine Learning ASIC Instances
+  :instance_store_size: 8160437862400
+  :instance_store_size_gb: 7600.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 4
+  :intel_aes_ni: true
+  :intel_avx: true
+  :intel_avx2:
+  :intel_turbo: true
+  :memory: 2199023255552
+  :memory_gb: 2048
+  :name: trn3.48xlarge
+  :network_performance: :very_high
+  :physical_processor: Intel Xeon Scalable (Emerald Rapids)
+  :processor_clock_speed: 3.2 GHz
   :vcpu: 192
   :virtualization_type: []
   :vpc_only: true
