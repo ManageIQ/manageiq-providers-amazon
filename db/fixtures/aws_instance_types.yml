@@ -14594,6 +14594,566 @@ i8ge.xlarge:
   :vcpu: 4
   :virtualization_type: []
   :vpc_only: true
+i9g.12xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: I9G 12xlarge Extra Large
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Storage optimized
+  :instance_store_size: 12079595520000
+  :instance_store_size_gb: 11250.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 2
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 412316860416
+  :memory_gb: 384
+  :name: i9g.12xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 48
+  :virtualization_type: []
+  :vpc_only: true
+i9g.16xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: I9G 16xlarge Extra Large
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Storage optimized
+  :instance_store_size: 16106127360000
+  :instance_store_size_gb: 15000.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 8
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 549755813888
+  :memory_gb: 512
+  :name: i9g.16xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 64
+  :virtualization_type: []
+  :vpc_only: true
+i9g.24xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: I9G 24xlarge
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Storage optimized
+  :instance_store_size: 24159191040000
+  :instance_store_size_gb: 22500.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 4
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 824633720832
+  :memory_gb: 768
+  :name: i9g.24xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 96
+  :virtualization_type: []
+  :vpc_only: true
+i9g.2xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: I9G Double Extra Large
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Storage optimized
+  :instance_store_size: 2013265920000
+  :instance_store_size_gb: 1875.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 1
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 68719476736
+  :memory_gb: 64
+  :name: i9g.2xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 8
+  :virtualization_type: []
+  :vpc_only: true
+i9g.48xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: I9G 48xlarge
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Storage optimized
+  :instance_store_size: 48318382080000
+  :instance_store_size_gb: 45000.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 8
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 1649267441664
+  :memory_gb: 1536
+  :name: i9g.48xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 192
+  :virtualization_type: []
+  :vpc_only: true
+i9g.4xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: I9G Quadruple Extra Large
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Storage optimized
+  :instance_store_size: 4026531840000
+  :instance_store_size_gb: 3750.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 2
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 137438953472
+  :memory_gb: 128
+  :name: i9g.4xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 16
+  :virtualization_type: []
+  :vpc_only: true
+i9g.8xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: I9G Eight Extra Large
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Storage optimized
+  :instance_store_size: 8053063680000
+  :instance_store_size_gb: 7500.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 4
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 274877906944
+  :memory_gb: 256
+  :name: i9g.8xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 32
+  :virtualization_type: []
+  :vpc_only: true
+i9g.large:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: I9G Large
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Storage optimized
+  :instance_store_size: 502511173632
+  :instance_store_size_gb: 468.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 1
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 17179869184
+  :memory_gb: 16
+  :name: i9g.large
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 2
+  :virtualization_type: []
+  :vpc_only: true
+i9g.metal-48xl:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: I9G Metal-48xl
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Storage optimized
+  :instance_store_size: 48318382080000
+  :instance_store_size_gb: 45000.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 8
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 1649267441664
+  :memory_gb: 1536
+  :name: i9g.metal-48xl
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 192
+  :virtualization_type: []
+  :vpc_only: true
+i9g.xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: I9G Extra Large
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Storage optimized
+  :instance_store_size: 1006096089088
+  :instance_store_size_gb: 937.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 1
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 34359738368
+  :memory_gb: 32
+  :name: i9g.xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 4
+  :virtualization_type: []
+  :vpc_only: true
+i9ge.12xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: I9GE 12xlarge Extra Large
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Storage optimized
+  :instance_store_size: 32212254720000
+  :instance_store_size_gb: 30000.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 4
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 412316860416
+  :memory_gb: 384
+  :name: i9ge.12xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 48
+  :virtualization_type: []
+  :vpc_only: true
+i9ge.18xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: I9GE 18xlarge
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Storage optimized
+  :instance_store_size: 48318382080000
+  :instance_store_size_gb: 45000.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 6
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 618475290624
+  :memory_gb: 576
+  :name: i9ge.18xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 72
+  :virtualization_type: []
+  :vpc_only: true
+i9ge.24xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: I9GE 24xlarge
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Storage optimized
+  :instance_store_size: 64424509440000
+  :instance_store_size_gb: 60000.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 8
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 824633720832
+  :memory_gb: 768
+  :name: i9ge.24xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 96
+  :virtualization_type: []
+  :vpc_only: true
+i9ge.2xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: I9GE Double Extra Large
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Storage optimized
+  :instance_store_size: 5368709120000
+  :instance_store_size_gb: 5000.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 2
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 68719476736
+  :memory_gb: 64
+  :name: i9ge.2xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 8
+  :virtualization_type: []
+  :vpc_only: true
+i9ge.3xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: I9GE 3xlarge
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Storage optimized
+  :instance_store_size: 8053063680000
+  :instance_store_size_gb: 7500.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 1
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 103079215104
+  :memory_gb: 96
+  :name: i9ge.3xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 12
+  :virtualization_type: []
+  :vpc_only: true
+i9ge.48xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: I9GE 48xlarge
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Storage optimized
+  :instance_store_size: 128849018880000
+  :instance_store_size_gb: 120000.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 8
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 1649267441664
+  :memory_gb: 1536
+  :name: i9ge.48xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 192
+  :virtualization_type: []
+  :vpc_only: true
+i9ge.6xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: I9GE 6xlarge
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Storage optimized
+  :instance_store_size: 16106127360000
+  :instance_store_size_gb: 15000.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 2
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 206158430208
+  :memory_gb: 192
+  :name: i9ge.6xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 24
+  :virtualization_type: []
+  :vpc_only: true
+i9ge.large:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: I9GE Large
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Storage optimized
+  :instance_store_size: 1342177280000
+  :instance_store_size_gb: 1250.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 1
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 17179869184
+  :memory_gb: 16
+  :name: i9ge.large
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 2
+  :virtualization_type: []
+  :vpc_only: true
+i9ge.metal-48xl:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: I9GE Metal-48xl
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Storage optimized
+  :instance_store_size: 128849018880000
+  :instance_store_size_gb: 120000.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 8
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 1649267441664
+  :memory_gb: 1536
+  :name: i9ge.metal-48xl
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 192
+  :virtualization_type: []
+  :vpc_only: true
+i9ge.xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: I9GE Extra Large
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Storage optimized
+  :instance_store_size: 2684354560000
+  :instance_store_size_gb: 2500.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 1
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 34359738368
+  :memory_gb: 32
+  :name: i9ge.xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 4
+  :virtualization_type: []
+  :vpc_only: true
 im4gn.16xlarge:
   :architecture:
   - :arm64
@@ -40189,6 +40749,510 @@ x8i.xlarge:
   :network_performance: :very_high
   :physical_processor: Intel Xeon Scalable (Granite Rapids)
   :processor_clock_speed: 3.9 GHz
+  :vcpu: 4
+  :virtualization_type: []
+  :vpc_only: true
+x9g.12xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: X9G 12xlarge Extra Large
+  :ebs_only: true
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Memory optimized
+  :instance_store_size: 0
+  :instance_store_size_gb: 0.0
+  :instance_store_type:
+  :instance_store_volumes: 0
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 824633720832
+  :memory_gb: 768
+  :name: x9g.12xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 48
+  :virtualization_type: []
+  :vpc_only: true
+x9g.24xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: X9G 24xlarge
+  :ebs_only: true
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Memory optimized
+  :instance_store_size: 0
+  :instance_store_size_gb: 0.0
+  :instance_store_type:
+  :instance_store_volumes: 0
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 1649267441664
+  :memory_gb: 1536
+  :name: x9g.24xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 96
+  :virtualization_type: []
+  :vpc_only: true
+x9g.2xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: X9G Double Extra Large
+  :ebs_only: true
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Memory optimized
+  :instance_store_size: 0
+  :instance_store_size_gb: 0.0
+  :instance_store_type:
+  :instance_store_volumes: 0
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 137438953472
+  :memory_gb: 128
+  :name: x9g.2xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 8
+  :virtualization_type: []
+  :vpc_only: true
+x9g.48xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: X9G 48xlarge
+  :ebs_only: true
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Memory optimized
+  :instance_store_size: 0
+  :instance_store_size_gb: 0.0
+  :instance_store_type:
+  :instance_store_volumes: 0
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 3298534883328
+  :memory_gb: 3072
+  :name: x9g.48xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 192
+  :virtualization_type: []
+  :vpc_only: true
+x9g.4xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: X9G Quadruple Extra Large
+  :ebs_only: true
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Memory optimized
+  :instance_store_size: 0
+  :instance_store_size_gb: 0.0
+  :instance_store_type:
+  :instance_store_volumes: 0
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 274877906944
+  :memory_gb: 256
+  :name: x9g.4xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 16
+  :virtualization_type: []
+  :vpc_only: true
+x9g.large:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: X9G Large
+  :ebs_only: true
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Memory optimized
+  :instance_store_size: 0
+  :instance_store_size_gb: 0.0
+  :instance_store_type:
+  :instance_store_volumes: 0
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 34359738368
+  :memory_gb: 32
+  :name: x9g.large
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 2
+  :virtualization_type: []
+  :vpc_only: true
+x9g.medium:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: X9G Medium
+  :ebs_only: true
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Memory optimized
+  :instance_store_size: 0
+  :instance_store_size_gb: 0.0
+  :instance_store_type:
+  :instance_store_volumes: 0
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 17179869184
+  :memory_gb: 16
+  :name: x9g.medium
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 1
+  :virtualization_type: []
+  :vpc_only: true
+x9g.metal-48xl:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: X9G Metal-48xl
+  :ebs_only: true
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Memory optimized
+  :instance_store_size: 0
+  :instance_store_size_gb: 0.0
+  :instance_store_type:
+  :instance_store_volumes: 0
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 3298534883328
+  :memory_gb: 3072
+  :name: x9g.metal-48xl
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 192
+  :virtualization_type: []
+  :vpc_only: true
+x9g.xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: X9G Extra Large
+  :ebs_only: true
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Memory optimized
+  :instance_store_size: 0
+  :instance_store_size_gb: 0.0
+  :instance_store_type:
+  :instance_store_volumes: 0
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 68719476736
+  :memory_gb: 64
+  :name: x9g.xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 4
+  :virtualization_type: []
+  :vpc_only: true
+x9gd.12xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: X9GD 12xlarge Extra Large
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Memory optimized
+  :instance_store_size: 3060164198400
+  :instance_store_size_gb: 2850.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 3
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 824633720832
+  :memory_gb: 768
+  :name: x9gd.12xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 48
+  :virtualization_type: []
+  :vpc_only: true
+x9gd.24xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: X9GD 24xlarge
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Memory optimized
+  :instance_store_size: 6120328396800
+  :instance_store_size_gb: 5700.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 3
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 1649267441664
+  :memory_gb: 1536
+  :name: x9gd.24xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 96
+  :virtualization_type: []
+  :vpc_only: true
+x9gd.2xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: X9GD Double Extra Large
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Memory optimized
+  :instance_store_size: 508953624576
+  :instance_store_size_gb: 474.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 1
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 137438953472
+  :memory_gb: 128
+  :name: x9gd.2xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 8
+  :virtualization_type: []
+  :vpc_only: true
+x9gd.48xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: X9GD 48xlarge
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Memory optimized
+  :instance_store_size: 12240656793600
+  :instance_store_size_gb: 11400.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 3
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 3298534883328
+  :memory_gb: 3072
+  :name: x9gd.48xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 192
+  :virtualization_type: []
+  :vpc_only: true
+x9gd.4xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: X9GD Quadruple Extra Large
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Memory optimized
+  :instance_store_size: 1020054732800
+  :instance_store_size_gb: 950.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 1
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 274877906944
+  :memory_gb: 256
+  :name: x9gd.4xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 16
+  :virtualization_type: []
+  :vpc_only: true
+x9gd.large:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: X9GD Large
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Memory optimized
+  :instance_store_size: 126701535232
+  :instance_store_size_gb: 118.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 1
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 34359738368
+  :memory_gb: 32
+  :name: x9gd.large
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 2
+  :virtualization_type: []
+  :vpc_only: true
+x9gd.medium:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: X9GD Medium
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Memory optimized
+  :instance_store_size: 63350767616
+  :instance_store_size_gb: 59.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 1
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 17179869184
+  :memory_gb: 16
+  :name: x9gd.medium
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 1
+  :virtualization_type: []
+  :vpc_only: true
+x9gd.metal-48xl:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: X9GD Metal-48xl
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Memory optimized
+  :instance_store_size: 12240656793600
+  :instance_store_size_gb: 11400.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 3
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 3298534883328
+  :memory_gb: 3072
+  :name: x9gd.metal-48xl
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
+  :vcpu: 192
+  :virtualization_type: []
+  :vpc_only: true
+x9gd.xlarge:
+  :architecture:
+  - :arm64
+  :cluster_networking:
+  :current_generation: true
+  :current_version: true
+  :description: X9GD Extra Large
+  :ebs_only: false
+  :ebs_optimized_available: true
+  :enhanced_networking: true
+  :family: Memory optimized
+  :instance_store_size: 254476812288
+  :instance_store_size_gb: 237.0
+  :instance_store_type: NVMe SSD
+  :instance_store_volumes: 1
+  :intel_aes_ni: true
+  :intel_avx:
+  :intel_avx2:
+  :intel_turbo:
+  :memory: 68719476736
+  :memory_gb: 64
+  :name: x9gd.xlarge
+  :network_performance: :very_high
+  :physical_processor: AWS Graviton5 Processor
+  :processor_clock_speed: 3.3 GHz
   :vcpu: 4
   :virtualization_type: []
   :vpc_only: true
