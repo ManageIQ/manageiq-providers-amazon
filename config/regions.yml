@@ -143,6 +143,10 @@ sa-east-1:
   :name: sa-east-1
   :hostname: ec2.sa-east-1.amazonaws.com
   :description: South America (Sao Paulo)
+sa-west-1:
+  :name: sa-west-1
+  :hostname: ec2.sa-west-1.amazonaws.com
+  :description: South America (Chile)
 us-east-1:
   :name: us-east-1
   :hostname: ec2.us-east-1.amazonaws.com
