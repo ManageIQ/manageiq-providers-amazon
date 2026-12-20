@@ -38744,7 +38744,7 @@ vt1.24xlarge:
   :current_version: true
   :description: VT1 24xlarge
   :ebs_only: true
-  :ebs_optimized_available: true
+  :ebs_optimized_available: false
   :enhanced_networking: true
   :family: Media Accelerator Instances
   :instance_store_size: 0
@@ -38758,7 +38758,7 @@ vt1.24xlarge:
   :memory: 206158430208
   :memory_gb: 192
   :name: vt1.24xlarge
-  :network_performance: :very_high
+  :network_performance: :25000_megabit
   :physical_processor: Intel Xeon Platinum 8259CL
   :processor_clock_speed: 2.5 GHz
   :vcpu: 96
@@ -38772,7 +38772,7 @@ vt1.3xlarge:
   :current_version: true
   :description: VT1 3xlarge
   :ebs_only: true
-  :ebs_optimized_available: true
+  :ebs_optimized_available: false
   :enhanced_networking: true
   :family: Media Accelerator Instances
   :instance_store_size: 0
@@ -38786,7 +38786,7 @@ vt1.3xlarge:
   :memory: 25769803776
   :memory_gb: 24
   :name: vt1.3xlarge
-  :network_performance: :very_high
+  :network_performance: :3125_megabit
   :physical_processor: Intel Xeon Platinum 8259CL
   :processor_clock_speed: 2.5 GHz
   :vcpu: 12
@@ -38800,7 +38800,7 @@ vt1.6xlarge:
   :current_version: true
   :description: VT1 6xlarge
   :ebs_only: true
-  :ebs_optimized_available: true
+  :ebs_optimized_available: false
   :enhanced_networking: true
   :family: Media Accelerator Instances
   :instance_store_size: 0
@@ -38814,7 +38814,7 @@ vt1.6xlarge:
   :memory: 51539607552
   :memory_gb: 48
   :name: vt1.6xlarge
-  :network_performance: :very_high
+  :network_performance: :6250_megabit
   :physical_processor: Intel Xeon Platinum 8259CL
   :processor_clock_speed: 2.5 GHz
   :vcpu: 24
